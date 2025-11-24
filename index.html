@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Média Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Média Escolar</h1>
+
+        <!-- Bimestre 1 -->
+        <div class="bimestre">
+            <h2>Bimestre 1</h2>
+            <label for="nota1_b1">Nota 1:</label>
+            <input type="number" id="nota1_b1" min="0" max="10" step="0.1">
+            <label for="nota2_b1">Nota 2:</label>
+            <input type="number" id="nota2_b1" min="0" max="10" step="0.1">
+            <button onclick="calcularMedia(1)">Calcular Média</button>
+            <p>Média: <span id="media_b1">0</span></p>
+        </div>
+
+        <!-- Bimestre 2 -->
+        <div class="bimestre">
+            <h2>Bimestre 2</h2>
+            <label for="nota1_b2">Nota 1:</label>
+            <input type="number" id="nota1_b2" min="0" max="10" step="0.1">
+            <label for="nota2_b2">Nota 2:</label>
+            <input type="number" id="nota2_b2" min="0" max="10" step="0.1">
+            <button onclick="calcularMedia(2)">Calcular Média</button>
+            <p>Média: <span id="media_b2">0</span></p>
+        </div>
+
+        <!-- Bimestre 3 -->
+        <div class="bimestre">
+            <h2>Bimestre 3</h2>
+            <label for="nota1_b3">Nota 1:</label>
+            <input type="number" id="nota1_b3" min="0" max="10" step="0.1">
+            <label for="nota2_b3">Nota 2:</label>
+            <input type="number" id="nota2_b3" min="0" max="10" step="0.1">
+            <button onclick="calcularMedia(3)">Calcular Média</button>
+            <p>Média: <span id="media_b3">0</span></p>
+        </div>
+
+        <!-- Bimestre 4 -->
+        <div class="bimestre">
+            <h2>Bimestre 4</h2>
+            <label for="nota1_b4">Nota 1:</label>
+            <input type="number" id="nota1_b4" min="0" max="10" step="0.1">
+            <label for="nota2_b4">Nota 2:</label>
+            <input type="number" id="nota2_b4" min="0" max="10" step="0.1">
+            <button onclick="calcularMedia(4)">Calcular Média</button>
+            <p>Média: <span id="media_b4">0</span></p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
